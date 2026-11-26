@@ -188,6 +188,9 @@ section{
 .project-card:hover{
     transform: translateY(-10px)scale(1.02);
 }
+#github-repo-btn{
+    color: white;
+}
 
 /* Skill Section */
 
